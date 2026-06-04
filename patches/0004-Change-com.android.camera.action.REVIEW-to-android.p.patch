@@ -1,11 +1,3 @@
-From bc7d0fc60ee9d610b1d65304ba648e63b2840b61 Mon Sep 17 00:00:00 2001
-From: Arian <arian.kulmer@web.de>
-Date: Wed, 16 Oct 2024 01:29:58 +0200
-Subject: [PATCH 4/5] Change com.android.camera.action.REVIEW to
- android.provider.action.REVIEW
-
-This is the standard intent for review actions
----
 diff --git a/smali/com/android/camera/o6.smali b/smali/com/android/camera/o6.smali
 index 3b3616fb..44da3e06 100644
 --- a/smali/com/android/camera/o6.smali
@@ -41,6 +33,3 @@ index d20d88d5..4ea25408 100644
  
      invoke-static {p1, v1, p0}, Lcom/android/camera/log/Log;->d(Ljava/lang/String;Ljava/lang/String;[Ljava/lang/Object;)V
  
--- 
-2.47.3
-
