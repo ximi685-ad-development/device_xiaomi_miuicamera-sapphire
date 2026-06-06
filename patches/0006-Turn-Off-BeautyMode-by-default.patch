@@ -1,0 +1,13 @@
+diff --git a/smali/com/android/camera/c3.smali b/smali/com/android/camera/c3.smali
+index 1dfc3ddd..2317852f 100644
+--- a/smali/com/android/camera/c3.smali
++++ b/smali/com/android/camera/c3.smali
+@@ -18017,7 +18017,7 @@
+ 
+     move-result-object v1
+ 
+-    const/4 v2, 0x0
++    const/4 v2, 0x1
+ 
+     invoke-virtual {v0, v1, v2}, Lcom/android/camera/data/data/f;->getBoolean(Ljava/lang/String;Z)Z
+ 

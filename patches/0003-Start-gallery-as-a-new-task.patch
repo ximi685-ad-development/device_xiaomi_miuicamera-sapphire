@@ -4,7 +4,7 @@ index d20d88d5..69dcbbea 100644
 +++ b/smali/com/android/camera/r3.smali
 @@ -1068,6 +1068,11 @@
  
-     invoke-virtual {p0, v0}, Landroid/content/Intent;->setPackage(Ljava/lang/String;)Landroid/content/Intent;
+     invoke-virtual {p0, v0}, Landroid/content/Intent;->addCategory(Ljava/lang/String;)Landroid/content/Intent;
  
 +    # FLAG_ACTIVITY_NEW_TASK
 +    const v0, 0x10000000
